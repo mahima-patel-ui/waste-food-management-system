@@ -1,0 +1,625 @@
+City,completed,pending,cancelled
+South Kathryn,5,1,1
+Devinmouth,4,1,1
+East Heatherport,4,1,7
+New Carol,4,1,2
+Coleburgh,4,0,0
+Zimmermanville,4,0,1
+Lake Andrewmouth,3,4,2
+East Stephanie,3,3,0
+Jamesfurt,3,3,3
+Perezport,3,2,0
+Phillipsfort,3,2,1
+Clarkberg,3,1,1
+Jasonmouth,3,1,0
+Patrickfort,3,0,0
+Shortfurt,3,0,0
+Frederickside,2,3,0
+North William,2,3,0
+Anneville,2,2,1
+East Candace,2,2,0
+Adambury,2,1,0
+Cameronside,2,1,0
+Cunninghambury,2,1,0
+Jordanborough,2,1,2
+Leslieville,2,1,1
+Michaelton,2,1,0
+New Ginaborough,2,1,0
+North Mike,2,1,1
+North Sherrimouth,2,1,2
+North Tom,2,1,0
+Roachhaven,2,1,1
+Russellfurt,2,1,0
+South Alicia,2,1,0
+South Stefanietown,2,1,1
+Timothychester,2,1,3
+Vazquezshire,2,1,0
+West Adam,2,1,1
+West Kevin,2,1,1
+Westmouth,2,1,0
+Youngchester,2,1,0
+Brittanyville,2,0,1
+Danachester,2,0,1
+Derekport,2,0,0
+East Sandratown,2,0,2
+Harrishaven,2,0,0
+Heatherview,2,0,0
+Lake Amymouth,2,0,1
+Lake Justin,2,0,0
+Lake Latasha,2,0,0
+Lake Michaelfurt,2,0,0
+Lake Theresa,2,0,1
+Lake Vanessa,2,0,0
+Louismouth,2,0,2
+Marthaside,2,0,0
+Marymouth,2,0,1
+Murrayborough,2,0,0
+New Aaronberg,2,0,0
+New Dawnborough,2,0,0
+New John,2,0,1
+Port Marcland,2,0,0
+Port Troychester,2,0,0
+South Christopherborough,2,0,1
+South Edwardtown,2,0,0
+South Kellyville,2,0,0
+South Lisaberg,2,0,2
+South Michaelberg,2,0,0
+Toddstad,2,0,1
+Walterborough,2,0,1
+West Lauraborough,2,0,1
+West Omarside,2,0,0
+North Kevinhaven,1,4,0
+Allenton,1,3,0
+East John,1,3,3
+Lake Stephen,1,3,1
+New Curtis,1,3,1
+Thomasville,1,3,2
+West Billborough,1,3,0
+Bradleyport,1,2,1
+East Angelafort,1,2,0
+East Garyton,1,2,0
+East Terrancemouth,1,2,2
+Jeffreyshire,1,2,1
+Manuelhaven,1,2,0
+North Katherineshire,1,2,0
+North Keith,1,2,0
+North Stevenbury,1,2,2
+Port Karen,1,2,1
+Stevenchester,1,2,2
+West Karen,1,2,0
+Aprilberg,1,1,0
+Basstown,1,1,1
+Batesstad,1,1,0
+Bentleyburgh,1,1,1
+Brandyberg,1,1,0
+Brittanyside,1,1,2
+Chelseaside,1,1,0
+Darrylchester,1,1,1
+Davidborough,1,1,0
+Davidland,1,1,0
+Davidville,1,1,2
+Donnaborough,1,1,2
+East Angela,1,1,0
+East Bernard,1,1,1
+East Craig,1,1,0
+East Lisa,1,1,0
+East Tammy,1,1,2
+Harrisonbury,1,1,1
+Herbertbury,1,1,0
+Hestermouth,1,1,1
+Jonathanhaven,1,1,1
+Jonathanstad,1,1,1
+Joshuastad,1,1,0
+Lake Jessicamouth,1,1,0
+Lake Kari,1,1,1
+Lake Shelby,1,1,0
+Lake Tamara,1,1,0
+Lindseyland,1,1,1
+Manningshire,1,1,0
+Maxwellburgh,1,1,3
+Meghanfurt,1,1,0
+Morriston,1,1,0
+New Baileyfort,1,1,2
+New Bobbytown,1,1,0
+New Evanport,1,1,1
+North Gary,1,1,0
+North Katelynland,1,1,0
+North Victoriastad,1,1,1
+Olsenstad,1,1,0
+Paulmouth,1,1,1
+Pereztown,1,1,1
+Port Donnaton,1,1,0
+Port Emilyburgh,1,1,0
+Port Kevinburgh,1,1,1
+Raybury,1,1,0
+Samanthabury,1,1,0
+South Allisonburgh,1,1,0
+South Andrewport,1,1,0
+South Justinborough,1,1,2
+South Nicole,1,1,0
+Taylormouth,1,1,0
+West Adammouth,1,1,1
+West Danielborough,1,1,1
+West Melissastad,1,1,0
+Williamsonmouth,1,1,0
+Woodport,1,1,1
+Yatesside,1,1,0
+Allenborough,1,0,0
+Amberton,1,0,2
+Andersonmouth,1,0,1
+Andersonville,1,0,0
+Andreaborough,1,0,2
+Benjaminstad,1,0,0
+Bentonfurt,1,0,1
+Brownberg,1,0,0
+Brownchester,1,0,0
+Davidport,1,0,0
+East Andrea,1,0,1
+East Andrewland,1,0,2
+East Brittanyland,1,0,0
+East Courtneymouth,1,0,0
+East Deniseborough,1,0,0
+East Edwinburgh,1,0,0
+East Elizabethberg,1,0,2
+East Emily,1,0,0
+East Emilyburgh,1,0,0
+East Roberthaven,1,0,2
+East Timothy,1,0,0
+Edwardsbury,1,0,1
+Gaineschester,1,0,1
+Garciatown,1,0,1
+Garzaville,1,0,0
+Gibsonfort,1,0,0
+Gutierrezshire,1,0,2
+Heatherside,1,0,0
+Huberstad,1,0,0
+Jeffreybury,1,0,1
+Johnsonborough,1,0,0
+Jonathanmouth,1,0,1
+Jonestown,1,0,1
+Keithburgh,1,0,1
+Kevinfort,1,0,1
+Lake Cathy,1,0,1
+Lake Christopherburgh,1,0,1
+Lake Heather,1,0,0
+Lake Jamestown,1,0,0
+Lake Jasmin,1,0,0
+Lake Jason,1,0,1
+Lake Lauraton,1,0,0
+Lake Vanessaland,1,0,0
+Laurietown,1,0,1
+Lewishaven,1,0,2
+Linchester,1,0,1
+Longland,1,0,1
+Marissaville,1,0,1
+Matthewbury,1,0,0
+Maysside,1,0,3
+Mcclainfurt,1,0,0
+Mendezmouth,1,0,2
+Millerview,1,0,0
+Mitchellmouth,1,0,0
+New Billy,1,0,0
+New Calebberg,1,0,0
+New Douglas,1,0,0
+New Erica,1,0,0
+New Lisa,1,0,0
+New Robertstad,1,0,0
+New Zachary,1,0,0
+North Ashley,1,0,0
+North Crystal,1,0,1
+North Destiny,1,0,1
+North Edwinchester,1,0,0
+North Katelyn,1,0,2
+North Lisaland,1,0,0
+North Nathan,1,0,0
+Padillatown,1,0,1
+Pearsonchester,1,0,1
+Port Amandamouth,1,0,1
+Port Bryce,1,0,0
+Port Connie,1,0,0
+Port Davidshire,1,0,0
+Port Emily,1,0,1
+Port Eric,1,0,1
+Port Lisamouth,1,0,0
+Port Matthew,1,0,0
+Port Melanie,1,0,0
+Port Patrick,1,0,2
+Port Peter,1,0,0
+Ramseyfort,1,0,0
+Ruizmouth,1,0,1
+Samueltown,1,0,0
+South Bradleyburgh,1,0,3
+South Douglashaven,1,0,0
+South Jerryside,1,0,0
+Spenceland,1,0,0
+Steeleport,1,0,1
+Sylviabury,1,0,0
+Timothyview,1,0,0
+Tinamouth,1,0,0
+Toddberg,1,0,2
+Wadeville,1,0,1
+Walkerfurt,1,0,0
+West Corey,1,0,0
+West Dannyland,1,0,0
+West Kara,1,0,0
+West Lisamouth,1,0,0
+West Lucasville,1,0,0
+West Miaside,1,0,1
+West Michael,1,0,0
+West Whitneymouth,1,0,3
+East Austin,0,3,3
+Lake Mistyton,0,3,0
+Muellermouth,0,3,0
+North Ianbury,0,3,1
+Watsonstad,0,3,1
+Carolchester,0,2,2
+Colemanton,0,2,0
+East Jacobchester,0,2,0
+Erikatown,0,2,1
+Johnton,0,2,0
+Joneshaven,0,2,1
+Lake Joseph,0,2,0
+Lake Rachael,0,2,0
+Lewisberg,0,2,2
+New Joel,0,2,0
+New Michelle,0,2,0
+New Richard,0,2,0
+North Charlesside,0,2,1
+North James,0,2,1
+North Julieburgh,0,2,0
+Pamelaberg,0,2,0
+Port Andrea,0,2,0
+Port Robin,0,2,2
+Port Victoria,0,2,0
+Priceland,0,2,0
+Reidland,0,2,1
+South Kellyberg,0,2,0
+South Randy,0,2,0
+South Thomasville,0,2,0
+Stephanieberg,0,2,0
+West Sharonview,0,2,1
+Williamsmouth,0,2,3
+Alexanderchester,0,1,1
+Amandashire,0,1,0
+Anthonyshire,0,1,0
+Bellport,0,1,0
+Blaketown,0,1,0
+Bonillahaven,0,1,0
+Boylechester,0,1,0
+Brittanyland,0,1,2
+Callahanside,0,1,1
+Castilloport,0,1,1
+Charlesmouth,0,1,1
+Chelseyfort,0,1,0
+Christinamouth,0,1,1
+Cisnerostown,0,1,2
+Collinsmouth,0,1,1
+East Amyfurt,0,1,0
+East Anthony,0,1,1
+East Ashleyshire,0,1,0
+East Johnburgh,0,1,0
+East Nicholasbury,0,1,0
+East Robert,0,1,1
+East Samantha,0,1,1
+Evansmouth,0,1,0
+Floresville,0,1,0
+Fowlerbury,0,1,0
+Gardnerfort,0,1,0
+Grahamside,0,1,0
+Jasonstad,0,1,2
+Jenniferville,0,1,0
+Jessicaland,0,1,1
+Lake Alicia,0,1,1
+Lake April,0,1,2
+Lake Christophermouth,0,1,0
+Lake Donna,0,1,1
+Lake George,0,1,0
+Lake James,0,1,0
+Lake Karenfurt,0,1,1
+Lake Lorrainefort,0,1,1
+Lake Michael,0,1,1
+Lake Ryanbury,0,1,0
+Lake Traceyburgh,0,1,0
+Latoyaberg,0,1,0
+Lindseybury,0,1,2
+Madisonfort,0,1,1
+Marcstad,0,1,0
+Maynardstad,0,1,1
+Medinatown,0,1,1
+Meganshire,0,1,0
+Michaelport,0,1,2
+Mooreview,0,1,0
+New Amanda,0,1,1
+New Daniel,0,1,0
+New Denise,0,1,3
+New Jacob,0,1,1
+New Jamesburgh,0,1,0
+New Jessica,0,1,2
+New Larry,0,1,0
+New Ninashire,0,1,0
+New Ricky,0,1,0
+New Travisshire,0,1,2
+Nolanmouth,0,1,0
+North Aaron,0,1,0
+North Amanda,0,1,1
+North Catherine,0,1,0
+North Ebony,0,1,0
+North Garybury,0,1,0
+North Mariahchester,0,1,0
+North Melanie,0,1,0
+North Sharonburgh,0,1,1
+Penabury,0,1,0
+Port Lesliebury,0,1,0
+Port Markview,0,1,1
+Port Staceymouth,0,1,0
+Port Tanyaburgh,0,1,0
+Rebeccaburgh,0,1,0
+Richardsonhaven,0,1,1
+Robertshire,0,1,0
+Roystad,0,1,0
+Sandrastad,0,1,0
+Shirleyland,0,1,1
+Snyderton,0,1,0
+Solisburgh,0,1,0
+South Anne,0,1,0
+South Brenda,0,1,0
+South Charles,0,1,0
+South Davidside,0,1,0
+South Jacobport,0,1,1
+South Tylerstad,0,1,0
+Valdezborough,0,1,0
+Velazquezview,0,1,0
+Walterton,0,1,0
+Watsonton,0,1,0
+West Amandafurt,0,1,1
+West Anthonymouth,0,1,0
+West Brandon,0,1,0
+West Dawn,0,1,0
+West Larry,0,1,0
+West Melissa,0,1,0
+West Robert,0,1,0
+West Samantha,0,1,0
+West Stevenport,0,1,0
+West Tinamouth,0,1,0
+Wilsonview,0,1,0
+Andrewsmouth,0,0,0
+Annahaven,0,0,0
+Anthonyborough,0,0,1
+Anthonyhaven,0,0,0
+Anthonyton,0,0,1
+Ashleyhaven,0,0,0
+Bairdfort,0,0,0
+Bartonborough,0,0,2
+Belindaville,0,0,0
+Brendantown,0,0,0
+Brianside,0,0,0
+Brittanyport,0,0,0
+Brookeland,0,0,1
+Brownshire,0,0,2
+Browntown,0,0,0
+Cannonside,0,0,0
+Carlborough,0,0,0
+Carlbury,0,0,1
+Carrport,0,0,0
+Chambersfort,0,0,0
+Charlesview,0,0,0
+Christinaland,0,0,0
+Christinetown,0,0,1
+Christopherstad,0,0,1
+Christopherton,0,0,2
+Connieside,0,0,0
+Cordovaborough,0,0,0
+Crystalborough,0,0,0
+Davisview,0,0,1
+Deborahfurt,0,0,2
+Deborahland,0,0,1
+Deckermouth,0,0,2
+East Aaron,0,0,1
+East Christophertown,0,0,0
+East Cynthia,0,0,0
+East Deborah,0,0,0
+East Elizabeth,0,0,1
+East Kevin,0,0,1
+East Kimberly,0,0,0
+East Laurashire,0,0,0
+East Lindsayville,0,0,0
+East Lori,0,0,1
+East Meganfort,0,0,2
+East Melissa,0,0,0
+East Michelle,0,0,0
+East Phillipton,0,0,0
+East Richardside,0,0,1
+East Rossside,0,0,0
+East Sandra,0,0,0
+East Shanestad,0,0,1
+East Sheena,0,0,1
+East Sonyaport,0,0,1
+East Williamshire,0,0,0
+Elliottberg,0,0,0
+Francisshire,0,0,2
+Garciamouth,0,0,0
+Garciaport,0,0,0
+Garciaside,0,0,0
+Ginaview,0,0,1
+Hawkinsmouth,0,0,0
+Heathermouth,0,0,0
+Henrychester,0,0,1
+Hollyhaven,0,0,2
+Jamesport,0,0,0
+Janetborough,0,0,0
+Jasmineberg,0,0,0
+Jasonland,0,0,0
+Jefferyside,0,0,0
+Jeffreyport,0,0,1
+Jennifertown,0,0,0
+Jeremiahfort,0,0,0
+Jimmyberg,0,0,0
+Johnport,0,0,0
+Johnsonside,0,0,0
+Johnstonhaven,0,0,0
+Jordanhaven,0,0,1
+Josephburgh,0,0,0
+Joseville,0,0,0
+Justinhaven,0,0,1
+Katherinefurt,0,0,0
+Kellytown,0,0,0
+Kentland,0,0,0
+Kylehaven,0,0,0
+Lake Anthonyport,0,0,0
+Lake Benjamin,0,0,0
+Lake Coryhaven,0,0,1
+Lake Deborah,0,0,0
+Lake Diane,0,0,1
+Lake Jeffreytown,0,0,0
+Lake Kendramouth,0,0,0
+Lake Kristentown,0,0,2
+Lake Maria,0,0,1
+Lake Nathan,0,0,0
+Lake Raymondton,0,0,0
+Lake Regina,0,0,2
+Lake Richardhaven,0,0,0
+Lake Travis,0,0,1
+Leeburgh,0,0,2
+Lesterstad,0,0,3
+Lisamouth,0,0,1
+Lopezport,0,0,0
+Madelinechester,0,0,0
+Markport,0,0,1
+Martinville,0,0,0
+Michaelview,0,0,1
+Mikaylachester,0,0,0
+Mooneybury,0,0,0
+Mooremouth,0,0,0
+Moralesside,0,0,1
+Morganhaven,0,0,0
+Mortonfort,0,0,1
+Moseshaven,0,0,0
+New Connorfort,0,0,0
+New Hannah,0,0,1
+New Hollyfurt,0,0,0
+New Leslieport,0,0,0
+New Matthew,0,0,1
+New Michaelmouth,0,0,0
+New Monicaside,0,0,0
+New Rachel,0,0,2
+New Rodneyville,0,0,1
+New Thomasmouth,0,0,0
+New Tiffanystad,0,0,0
+Nicoletown,0,0,1
+North Brendaborough,0,0,0
+North Brentbury,0,0,0
+North Brooke,0,0,0
+North Caitlin,0,0,1
+North Carolfurt,0,0,0
+North Chase,0,0,0
+North Douglasfurt,0,0,2
+North Elizabeth,0,0,0
+North Jamesberg,0,0,0
+North Joseph,0,0,0
+North Kennethshire,0,0,0
+North Kylestad,0,0,0
+North Lauren,0,0,0
+North Lindseychester,0,0,0
+North Mary,0,0,0
+North Michelle,0,0,0
+North Nicholas,0,0,2
+North Ryan,0,0,1
+North Sharonberg,0,0,1
+North Steven,0,0,0
+North Susan,0,0,0
+North Tracy,0,0,1
+Patrickmouth,0,0,1
+Perkinsbury,0,0,0
+Petersonburgh,0,0,0
+Phillipsmouth,0,0,0
+Port Aaron,0,0,0
+Port Andre,0,0,0
+Port Anita,0,0,1
+Port Carrie,0,0,0
+Port Daniellechester,0,0,0
+Port David,0,0,0
+Port Dianaberg,0,0,1
+Port Dustin,0,0,1
+Port Erin,0,0,0
+Port Gregton,0,0,1
+Port Heidiland,0,0,0
+Port Jacob,0,0,3
+Port Jeffrey,0,0,0
+Port Kendraborough,0,0,0
+Port Lance,0,0,0
+Port Leahfurt,0,0,0
+Port Marissachester,0,0,0
+Port Melissa,0,0,2
+Port Michael,0,0,0
+Port Michaelshire,0,0,0
+Port Richardshire,0,0,1
+Port Robertport,0,0,3
+Port Ronaldshire,0,0,0
+Port Rubenville,0,0,0
+Port Timothystad,0,0,0
+Ramosville,0,0,0
+Randallchester,0,0,0
+Reyesshire,0,0,0
+Riceshire,0,0,0
+Richchester,0,0,0
+Rodriguezfurt,0,0,0
+Rodriguezview,0,0,1
+Rogersmouth,0,0,1
+Salastown,0,0,0
+Salinasville,0,0,0
+Saraburgh,0,0,0
+Sarahland,0,0,0
+Scottchester,0,0,0
+Sharonton,0,0,1
+Sheenashire,0,0,0
+Sheilaburgh,0,0,0
+Smithfort,0,0,2
+Smithmouth,0,0,0
+South Bryan,0,0,0
+South Crystalberg,0,0,0
+South Danielle,0,0,1
+South Donald,0,0,0
+South Jeffreyburgh,0,0,0
+South Jessicachester,0,0,0
+South Jillshire,0,0,3
+South Johnshire,0,0,1
+South Karen,0,0,0
+South Kevinhaven,0,0,1
+South Marthahaven,0,0,0
+South Michellechester,0,0,1
+South Nicholasville,0,0,0
+South Richard,0,0,0
+South Richardhaven,0,0,0
+South Robert,0,0,0
+South Russelltown,0,0,0
+South Tiffanyfort,0,0,3
+South William,0,0,0
+Steveport,0,0,0
+Strongmouth,0,0,1
+Tamaraside,0,0,0
+Tammyside,0,0,1
+Taylorchester,0,0,0
+Thorntonbury,0,0,1
+Torresshire,0,0,0
+Tyronebury,0,0,0
+Valentineside,0,0,0
+Villaborough,0,0,1
+Villastad,0,0,1
+Weberfurt,0,0,0
+West Aliciabury,0,0,0
+West Catherine,0,0,1
+West Cherylfort,0,0,0
+West Hunter,0,0,0
+West James,0,0,0
+West Juliabury,0,0,2
+West Kelli,0,0,0
+West Matthew,0,0,0
+West Samuelfurt,0,0,0
+West Vanessafort,0,0,1
+Westbury,0,0,1
+Wheelermouth,0,0,0
+Williamland,0,0,0
+Williamsfort,0,0,1
+Williamview,0,0,1
+Wilsonport,0,0,1
+Zimmermanton,0,0,1

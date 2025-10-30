@@ -1,0 +1,714 @@
+Food_ID,Food_Name,Location,Quantity
+42,Rice,North Michelle,50
+67,Rice,Madisonfort,50
+124,Salad,Sheilaburgh,50
+150,Fish,West Whitneymouth,50
+162,Pasta,Lake Karenfurt,50
+198,Bread,Jefferyside,50
+246,Salad,South Danielle,50
+260,Fruits,Jessicaland,50
+433,Dairy,Russellfurt,50
+485,Salad,Shirleyland,50
+653,Soup,New Thomasmouth,50
+815,Pasta,Bairdfort,50
+818,Fish,South Michellechester,50
+837,Soup,Lesterstad,50
+872,Vegetables,Pamelaberg,50
+948,Fruits,Kylehaven,50
+8,Rice,South Christopherborough,49
+60,Pasta,Hawkinsmouth,49
+93,Salad,New Richard,49
+119,Bread,East Candace,49
+170,Fruits,Jeremiahfort,49
+264,Bread,North Douglasfurt,49
+330,Rice,North Charlesside,49
+416,Soup,West Sharonview,49
+417,Soup,Bartonborough,49
+513,Fruits,Crystalborough,49
+589,Rice,East Samantha,49
+631,Pasta,Muellermouth,49
+637,Chicken,East Sonyaport,49
+782,Rice,New Rachel,49
+812,Bread,Charlesmouth,49
+836,Salad,Maysside,49
+25,Rice,Medinatown,48
+38,Bread,Elliottberg,48
+39,Bread,Port Patrick,48
+127,Rice,Josephburgh,48
+186,Pasta,North Keith,48
+288,Bread,Lake Jamestown,48
+318,Pasta,Roystad,48
+341,Vegetables,East Phillipton,48
+365,Fruits,Ruizmouth,48
+383,Vegetables,Port Melanie,48
+497,Dairy,South Kathryn,48
+556,Fish,Hollyhaven,48
+780,Dairy,Penabury,48
+809,Dairy,Mooneybury,48
+975,Fish,Valentineside,48
+130,Vegetables,East Rossside,47
+147,Vegetables,North Katelynland,47
+276,Fruits,Port Erin,47
+309,Chicken,Brendantown,47
+376,Vegetables,Bentleyburgh,47
+452,Vegetables,Madelinechester,47
+555,Dairy,Solisburgh,47
+561,Pasta,Lake Kendramouth,47
+604,Pasta,Port Carrie,47
+662,Soup,East Craig,47
+666,Vegetables,Thorntonbury,47
+680,Dairy,Jonathanstad,47
+725,Soup,South Thomasville,47
+804,Fruits,West Vanessafort,47
+857,Pasta,Reyesshire,47
+3,Fruits,Lake Regina,46
+240,Fruits,Lake Amymouth,46
+409,Chicken,Medinatown,46
+518,Fruits,Paulmouth,46
+572,Bread,Port Markview,46
+619,Pasta,New Evanport,46
+655,Salad,Samanthabury,46
+743,Chicken,Brittanyside,46
+761,Dairy,Mooremouth,46
+820,Fruits,South Randy,46
+843,Fruits,Snyderton,46
+844,Fish,Brownshire,46
+960,Fish,New Calebberg,46
+163,Bread,East Terrancemouth,45
+172,Rice,Lake Karenfurt,45
+347,Chicken,Jonathanstad,45
+351,Bread,Lake Travis,45
+612,Vegetables,Priceland,45
+632,Fruits,North Stevenbury,45
+706,Dairy,East Lindsayville,45
+718,Vegetables,North Joseph,45
+781,Bread,Janetborough,45
+874,Bread,Jimmyberg,45
+939,Rice,Herbertbury,45
+968,Rice,Lake Maria,45
+974,Chicken,Heatherview,45
+43,Pasta,Patrickmouth,44
+83,Rice,North Ianbury,44
+135,Rice,Port Melissa,44
+255,Dairy,South Bryan,44
+259,Rice,Ashleyhaven,44
+280,Pasta,Heatherview,44
+285,Rice,North Aaron,44
+344,Vegetables,Lake Travis,44
+552,Dairy,Gardnerfort,44
+579,Dairy,Lake Stephen,44
+582,Soup,Jordanhaven,44
+583,Vegetables,Hollyhaven,44
+646,Fruits,East Ashleyshire,44
+652,Fruits,Colemanton,44
+719,Pasta,Browntown,44
+724,Dairy,Castilloport,44
+856,Rice,Jordanhaven,44
+885,Rice,Joseville,44
+899,Pasta,Valentineside,44
+942,Rice,New Leslieport,44
+965,Dairy,West James,44
+23,Salad,New Jessica,43
+478,Soup,Zimmermanton,43
+507,Chicken,Christopherton,43
+519,Pasta,Lake Christopherburgh,43
+614,Salad,Jonathanhaven,43
+677,Dairy,North Mariahchester,43
+704,Chicken,Anneville,43
+722,Soup,North Keith,43
+779,Bread,Belindaville,43
+834,Pasta,North Kylestad,43
+840,Dairy,Lisamouth,43
+881,Dairy,Jimmyberg,43
+894,Pasta,Saraburgh,43
+979,Pasta,Moralesside,43
+983,Fruits,Gardnerfort,43
+17,Chicken,East Ashleyshire,42
+31,Bread,Valdezborough,42
+118,Dairy,Port Michael,42
+207,Salad,Lake Lorrainefort,42
+329,Rice,North Ryan,42
+382,Salad,East Garyton,42
+400,Rice,Villastad,42
+508,Dairy,East John,42
+531,Salad,Port Robin,42
+595,Salad,South Crystalberg,42
+613,Bread,North Brendaborough,42
+648,Rice,West Miaside,42
+660,Salad,North Sherrimouth,42
+697,Chicken,Walterton,42
+729,Rice,Sharonton,42
+731,Fruits,East Elizabeth,42
+757,Dairy,Port Gregton,42
+923,Fruits,Perezport,42
+10,Rice,Markport,41
+20,Pasta,North Keith,41
+64,Soup,Lake Travis,41
+142,Soup,North Lindseychester,41
+257,Chicken,North Nicholas,41
+333,Salad,Port Connie,41
+358,Fruits,Lake Jason,41
+388,Soup,Johnsonborough,41
+424,Pasta,Leeburgh,41
+439,Fruits,Port David,41
+710,Chicken,Jeffreybury,41
+944,Vegetables,Williamland,41
+966,Dairy,East Robert,41
+976,Vegetables,West Kelli,41
+76,Pasta,North Kennethshire,40
+339,Pasta,Port Timothystad,40
+343,Bread,East Angela,40
+477,Dairy,New Carol,40
+502,Dairy,East Meganfort,40
+503,Rice,Lake Kendramouth,40
+573,Fish,South Davidside,40
+634,Bread,Carlbury,40
+650,Soup,Maynardstad,40
+717,Salad,East Austin,40
+773,Fish,Cordovaborough,40
+842,Bread,Carlbury,40
+890,Chicken,Bentleyburgh,40
+11,Pasta,Deborahland,39
+44,Bread,Bradleyport,39
+128,Rice,Gutierrezshire,39
+194,Chicken,South Kellyberg,39
+237,Salad,North Ebony,39
+249,Salad,Zimmermanville,39
+295,Soup,North Nicholas,39
+324,Soup,Thomasville,39
+411,Soup,Port Peter,39
+489,Fish,East Robert,39
+571,Salad,Lake Traceyburgh,39
+630,Bread,Lake Regina,39
+685,Rice,West Whitneymouth,39
+705,Fruits,Christinamouth,39
+747,Dairy,North Julieburgh,39
+768,Soup,Bradleyport,39
+913,Fruits,Alexanderchester,39
+927,Fruits,South Richardhaven,39
+956,Chicken,Heathermouth,39
+957,Fish,West Cherylfort,39
+21,Rice,West Aliciabury,38
+187,Dairy,Leeburgh,38
+218,Fish,North Brooke,38
+223,Bread,West Amandafurt,38
+235,Dairy,North Brentbury,38
+470,Salad,Port Leahfurt,38
+623,Salad,New Amanda,38
+642,Chicken,West Robert,38
+838,Bread,East Melissa,38
+876,Salad,North Susan,38
+895,Pasta,West Sharonview,38
+901,Vegetables,South Anne,38
+87,Salad,North Garybury,37
+157,Chicken,Meganshire,37
+211,Chicken,Michaelport,37
+274,Salad,South Danielle,37
+286,Pasta,South Karen,37
+506,Fruits,West Brandon,37
+563,Pasta,Brandyberg,37
+586,Vegetables,Lake Rachael,37
+754,Dairy,Port David,37
+772,Salad,South Christopherborough,37
+860,Fish,Steveport,37
+905,Bread,East Sheena,37
+910,Salad,Rogersmouth,37
+995,Rice,Rodriguezview,37
+80,Dairy,Nicoletown,36
+328,Chicken,Brookeland,36
+336,Dairy,East Angelafort,36
+395,Vegetables,Pamelaberg,36
+483,Vegetables,Anthonyborough,36
+553,Salad,New Daniel,36
+651,Pasta,Jasonstad,36
+759,Chicken,New Bobbytown,36
+954,Rice,North Caitlin,36
+982,Soup,Lake Christopherburgh,36
+36,Rice,New Jessica,35
+75,Bread,Davidborough,35
+102,Rice,Moralesside,35
+103,Bread,South Jerryside,35
+181,Rice,East Andrewland,35
+201,Soup,Jamesport,35
+301,Rice,New Tiffanystad,35
+370,Fruits,Port Melanie,35
+381,Pasta,New Michelle,35
+428,Dairy,Michaelport,35
+576,Salad,Basstown,35
+594,Chicken,Watsonstad,35
+880,Soup,Randallchester,35
+919,Soup,Port Dianaberg,35
+26,Vegetables,Christinaland,34
+392,Soup,Carlborough,34
+429,Pasta,Scottchester,34
+432,Dairy,West Hunter,34
+440,Pasta,Jonathanstad,34
+443,Chicken,North Catherine,34
+495,Pasta,New Denise,34
+549,Rice,North Kevinhaven,34
+645,Soup,North Ebony,34
+664,Bread,Villaborough,34
+689,Pasta,Port Dustin,34
+745,Fruits,New Amanda,34
+846,Salad,Cannonside,34
+967,Fruits,Donnaborough,34
+13,Fruits,Floresville,33
+61,Fruits,West Catherine,33
+81,Fruits,Fowlerbury,33
+141,Dairy,Lake Mistyton,33
+212,Salad,Andrewsmouth,33
+231,Rice,North Mary,33
+256,Rice,Jamesfurt,33
+349,Vegetables,Jonathanmouth,33
+364,Fish,Henrychester,33
+430,Dairy,East Michelle,33
+510,Salad,Padillatown,33
+540,Soup,South Kellyberg,33
+546,Pasta,Moseshaven,33
+629,Bread,Amandashire,33
+701,Salad,Leslieville,33
+736,Fruits,Mortonfort,33
+763,Fish,South Thomasville,33
+776,Chicken,Johnsonside,33
+813,Fish,Allenton,33
+963,Fish,East Kimberly,33
+112,Chicken,Brittanyside,32
+117,Soup,Johnstonhaven,32
+161,Vegetables,New Matthew,32
+248,Vegetables,Port Lance,32
+265,Fruits,East Tammy,32
+273,Salad,Port Richardshire,32
+293,Rice,Port Eric,32
+325,Chicken,West Robert,32
+407,Chicken,Blaketown,32
+482,Salad,Blaketown,32
+530,Soup,Marcstad,32
+699,Salad,Wilsonview,32
+749,Salad,Watsonstad,32
+848,Dairy,Taylorchester,32
+922,Soup,North Ianbury,32
+936,Chicken,Martinville,32
+106,Rice,Sharonton,31
+195,Vegetables,Williamsonmouth,31
+209,Fish,Smithfort,31
+289,Vegetables,Frederickside,31
+323,Dairy,Mendezmouth,31
+554,Soup,North Sharonburgh,31
+588,Dairy,South Kathryn,31
+712,Pasta,Chambersfort,31
+733,Pasta,East Anthony,31
+746,Bread,Joneshaven,31
+900,Dairy,Ginaview,31
+989,Bread,East Aaron,31
+48,Rice,North Jamesberg,30
+120,Rice,Lindseybury,30
+266,Soup,Morganhaven,30
+272,Vegetables,Anthonyshire,30
+277,Pasta,Toddberg,30
+394,Fruits,East Andrea,30
+525,Soup,Pamelaberg,30
+667,Soup,New Amanda,30
+770,Dairy,East Melissa,30
+863,Fruits,Port Robin,30
+7,Dairy,Nolanmouth,29
+90,Bread,East Jacobchester,29
+107,Salad,Port Jacob,29
+136,Bread,Jessicaland,29
+137,Pasta,West Adam,29
+182,Soup,Port Aaron,29
+224,Fruits,Brittanyland,29
+270,Pasta,Sandrastad,29
+362,Chicken,Lindseybury,29
+437,Chicken,North Tracy,29
+523,Salad,South Stefanietown,29
+564,Fish,Anneville,29
+716,Dairy,Frederickside,29
+732,Soup,Port Anita,29
+847,Pasta,Strongmouth,29
+946,Vegetables,Jonathanhaven,29
+18,Soup,Madisonfort,28
+114,Vegetables,West Kevin,28
+406,Salad,Stephanieberg,28
+498,Rice,Lake Diane,28
+673,Rice,Williamsmouth,28
+681,Bread,Clarkberg,28
+760,Dairy,Mikaylachester,28
+32,Rice,Port Kendraborough,27
+126,Dairy,Lake Rachael,27
+160,Rice,Deckermouth,27
+196,Fish,North Lauren,27
+208,Rice,New Curtis,27
+282,Fruits,West Tinamouth,27
+306,Salad,North Julieburgh,27
+314,Fish,West Juliabury,27
+464,Fish,Sandrastad,27
+501,Chicken,South Robert,27
+578,Salad,West Corey,27
+608,Vegetables,West Dawn,27
+617,Soup,Lake Diane,27
+726,Soup,East Cynthia,27
+823,Chicken,Lake George,27
+869,Fish,Jennifertown,27
+884,Chicken,Solisburgh,27
+82,Vegetables,North Kevinhaven,26
+98,Salad,Davidville,26
+129,Chicken,North Amanda,26
+175,Dairy,Johnton,26
+219,Fish,Jasmineberg,26
+226,Rice,Michaelport,26
+239,Pasta,Lewisberg,26
+320,Vegetables,North Douglasfurt,26
+493,Fish,West Samantha,26
+547,Chicken,South Bryan,26
+627,Vegetables,Pereztown,26
+656,Bread,Carolchester,26
+788,Fish,North Garybury,26
+959,Pasta,Port Patrick,26
+984,Chicken,New Joel,26
+79,Rice,Mooreview,25
+171,Salad,Port Michaelshire,25
+193,Pasta,South Alicia,25
+326,Soup,North Charlesside,25
+366,Chicken,South Jeffreyburgh,25
+480,Pasta,Wadeville,25
+511,Salad,Lake Michael,25
+524,Soup,West Juliabury,25
+533,Fruits,New Carol,25
+675,Soup,Amberton,25
+711,Pasta,Davidville,25
+802,Soup,Marymouth,25
+825,Salad,Manningshire,25
+865,Fish,South Charles,25
+992,Salad,Lake Coryhaven,25
+138,Soup,North Sharonberg,24
+296,Dairy,Jimmyberg,24
+363,Bread,East Melissa,24
+516,Fish,South Thomasville,24
+535,Fish,Salinasville,24
+679,Bread,Phillipsmouth,24
+831,Pasta,Jamesport,24
+935,Vegetables,Collinsmouth,24
+57,Chicken,South Jessicachester,23
+222,Vegetables,Port Heidiland,23
+369,Fruits,Lake Lorrainefort,23
+491,Fruits,Port Connie,23
+521,Vegetables,Mortonfort,23
+607,Vegetables,Brittanyland,23
+621,Soup,West Hunter,23
+791,Soup,South Jacobport,23
+817,Rice,East Brittanyland,23
+878,Rice,West Dawn,23
+986,Rice,Garciamouth,23
+2,Soup,West James,22
+108,Fruits,Thorntonbury,22
+158,Bread,North James,22
+164,Dairy,Carolchester,22
+165,Bread,Lake Kristentown,22
+177,Dairy,Port Michael,22
+271,Rice,Reidland,22
+377,Pasta,Port Andrea,22
+462,Soup,Christopherstad,22
+488,Fish,Bonillahaven,22
+587,Fruits,Leslieville,22
+850,Dairy,Kentland,22
+62,Rice,Port Andre,21
+125,Rice,Westbury,21
+263,Salad,Riceshire,21
+268,Fish,East Andrea,21
+348,Fish,West Lauraborough,21
+431,Pasta,Bellport,21
+447,Soup,East Anthony,21
+449,Dairy,Jimmyberg,21
+453,Fish,Jeffreyshire,21
+472,Salad,Murrayborough,21
+580,Rice,Chelseyfort,21
+644,Bread,East Nicholasbury,21
+691,Rice,Lake Raymondton,21
+741,Fish,Williamview,21
+794,Fruits,Lake Christophermouth,21
+889,Soup,Port Ronaldshire,21
+24,Bread,Villastad,20
+132,Soup,Cisnerostown,20
+153,Fish,Port Andrea,20
+155,Fruits,North Destiny,20
+213,Fruits,Tyronebury,20
+287,Salad,Jenniferville,20
+307,Chicken,Jamesfurt,20
+434,Vegetables,Lake Justin,20
+442,Fish,North Kennethshire,20
+512,Chicken,Garciatown,20
+514,Salad,Sheenashire,20
+569,Fish,North Elizabeth,20
+605,Vegetables,Lake Benjamin,20
+928,Bread,East Shanestad,20
+951,Vegetables,Lake Joseph,20
+14,Bread,Sarahland,19
+151,Chicken,Port Robertport,19
+176,Fish,Williamsfort,19
+185,Soup,East Craig,19
+232,Soup,Allenton,19
+290,Dairy,Lake Andrewmouth,19
+390,Soup,New Richard,19
+425,Chicken,Mendezmouth,19
+473,Chicken,Markport,19
+591,Fruits,New John,19
+598,Rice,West Stevenport,19
+599,Fruits,Muellermouth,19
+633,Salad,Lake Michael,19
+753,Fruits,Port Jeffrey,19
+811,Salad,West Larry,19
+875,Bread,Port Staceymouth,19
+958,Soup,Woodport,19
+29,Bread,Bartonborough,18
+140,Chicken,Coleburgh,18
+143,Fish,Hollyhaven,18
+149,Fish,New Jamesburgh,18
+169,Fruits,East Sandra,18
+220,Pasta,Davisview,18
+252,Chicken,East Elizabethberg,18
+415,Vegetables,Callahanside,18
+509,Dairy,Port Melissa,18
+538,Dairy,Cisnerostown,18
+635,Pasta,East Terrancemouth,18
+751,Chicken,Francisshire,18
+814,Bread,Jefferyside,18
+914,Chicken,Manningshire,18
+1000,Salad,Charlesview,18
+45,Fish,Priceland,17
+146,Chicken,Garciaside,17
+242,Soup,Jimmyberg,17
+244,Soup,South Lisaberg,17
+247,Fish,East Andrewland,17
+334,Bread,New Rodneyville,17
+361,Dairy,South Jerryside,17
+455,Pasta,West Matthew,17
+574,Vegetables,South Bradleyburgh,17
+695,Fruits,East John,17
+708,Rice,East Amyfurt,17
+748,Soup,Rebeccaburgh,17
+750,Bread,Petersonburgh,17
+835,Vegetables,East Heatherport,17
+907,Chicken,Katherinefurt,17
+933,Dairy,Lake Regina,17
+994,Salad,New Amanda,17
+121,Vegetables,Rodriguezfurt,16
+300,Pasta,Castilloport,16
+346,Chicken,East Sheena,16
+399,Chicken,Tammyside,16
+456,Vegetables,Bellport,16
+458,Dairy,Paulmouth,16
+481,Dairy,East Robert,16
+550,Rice,New Ninashire,16
+584,Salad,Richchester,16
+698,Rice,Ramosville,16
+908,Rice,East Edwinburgh,16
+4,Fruits,Kellytown,15
+12,Pasta,North Steven,15
+54,Soup,North Lindseychester,15
+68,Rice,East Elizabethberg,15
+375,Vegetables,South Russelltown,15
+471,Pasta,East Williamshire,15
+484,Bread,South Michaelberg,15
+575,Pasta,Salastown,15
+602,Chicken,Erikatown,15
+676,Soup,Lake Donna,15
+686,Salad,Laurietown,15
+709,Chicken,Jasonland,15
+730,Soup,Lewisberg,15
+841,Chicken,Darrylchester,15
+996,Fish,Phillipsfort,15
+999,Pasta,Lake Mistyton,15
+5,Soup,Garciaport,14
+41,Chicken,Grahamside,14
+51,Dairy,Torresshire,14
+113,Soup,Latoyaberg,14
+299,Dairy,Port Victoria,14
+305,Soup,Perkinsbury,14
+345,Pasta,Thomasville,14
+379,Rice,North Ianbury,14
+384,Fish,Robertshire,14
+397,Salad,South Kevinhaven,14
+451,Fish,Smithmouth,14
+500,Pasta,North Melanie,14
+539,Vegetables,Perezport,14
+845,Bread,Port Victoria,14
+978,Dairy,South Richard,14
+53,Fruits,North Carolfurt,13
+86,Soup,Maynardstad,13
+310,Rice,Markport,13
+420,Soup,Wheelermouth,13
+445,Pasta,Manningshire,13
+475,Pasta,Donnaborough,13
+536,Rice,Christinetown,13
+592,Rice,Lake Ryanbury,13
+610,Pasta,East Jacobchester,13
+803,Chicken,North William,13
+858,Fruits,North Mike,13
+27,Salad,New Carol,12
+74,Chicken,West Juliabury,12
+145,Rice,East Richardside,12
+228,Rice,Gardnerfort,12
+291,Salad,Lindseybury,12
+322,Chicken,Johnport,12
+360,Chicken,Port Lisamouth,12
+505,Pasta,New Denise,12
+541,Vegetables,East Deborah,12
+597,Dairy,East Angela,12
+638,Rice,Kylehaven,12
+661,Bread,West Kevin,12
+752,Soup,Lake Justin,12
+824,Bread,East Stephanie,12
+887,Soup,South Bryan,12
+977,Vegetables,Maxwellburgh,12
+72,Dairy,Joneshaven,11
+123,Soup,Annahaven,11
+204,Fish,Weberfurt,11
+221,Bread,Lake James,11
+308,Soup,New Larry,11
+312,Fruits,North Julieburgh,11
+372,Pasta,North Sherrimouth,11
+402,Fish,Lake Benjamin,11
+526,Rice,New Jacob,11
+590,Fruits,Michaelview,11
+636,Fish,North James,11
+864,Soup,West Anthonymouth,11
+990,Pasta,Francisshire,11
+234,Rice,West Sharonview,10
+355,Pasta,Port Lesliebury,10
+412,Chicken,Stevenchester,10
+700,Dairy,Cisnerostown,10
+785,Bread,Lake Travis,10
+789,Chicken,New Connorfort,10
+33,Salad,North Amanda,9
+56,Vegetables,Lake April,9
+91,Vegetables,Brittanyport,9
+166,Soup,North Kevinhaven,9
+450,Bread,North Lindseychester,9
+537,Salad,Lake Deborah,9
+543,Fruits,South Tylerstad,9
+601,Vegetables,Watsonstad,9
+618,Soup,Lake Richardhaven,9
+641,Bread,South Andrewport,9
+891,Chicken,Watsonton,9
+99,Bread,Penabury,8
+250,Bread,Williamsfort,8
+331,Fish,East Kevin,8
+350,Pasta,Torresshire,8
+566,Fish,Port Rubenville,8
+570,Vegetables,East Lori,8
+581,Salad,South Tiffanyfort,8
+643,Salad,Andreaborough,8
+649,Dairy,West Samuelfurt,8
+678,Pasta,South Nicholasville,8
+796,Pasta,North Amanda,8
+883,Bread,Jordanborough,8
+918,Dairy,Marcstad,8
+993,Soup,Port Daniellechester,8
+70,Rice,Boylechester,7
+122,Fruits,South Thomasville,7
+159,Pasta,Cameronside,7
+184,Salad,Port Jeffrey,7
+283,Dairy,North Ianbury,7
+414,Vegetables,North Aaron,7
+467,Dairy,New Ricky,7
+469,Vegetables,Manuelhaven,7
+542,Bread,North Chase,7
+620,Chicken,Chelseyfort,7
+625,Rice,Davidville,7
+713,Fish,East Austin,7
+778,Dairy,Port Robin,7
+808,Dairy,Rodriguezview,7
+866,Fish,Lindseyland,7
+871,Chicken,South William,7
+938,Vegetables,Penabury,7
+971,Fish,East Richardside,7
+991,Vegetables,Carolchester,7
+35,Rice,East Austin,6
+66,Fish,Lake Donna,6
+267,Soup,West Lauraborough,6
+423,Fish,North Chase,6
+426,Bread,New Hannah,6
+436,Pasta,New Rodneyville,6
+466,Rice,Lake Nathan,6
+499,Salad,New John,6
+528,Chicken,Williamsmouth,6
+688,Salad,South Donald,6
+693,Chicken,East Angela,6
+702,Bread,West Samuelfurt,6
+740,Salad,Connieside,6
+839,Chicken,Jasonstad,6
+888,Salad,West Danielborough,6
+912,Dairy,South Jillshire,6
+987,Dairy,East Aaron,6
+96,Dairy,South Tiffanyfort,5
+192,Vegetables,Lake Jeffreytown,5
+304,Fish,Richardsonhaven,5
+337,Vegetables,East Laurashire,5
+353,Fruits,Deborahfurt,5
+474,Rice,New Curtis,5
+628,Fish,Port Patrick,5
+639,Salad,Wilsonport,5
+687,Pasta,Lake Alicia,5
+714,Pasta,Zimmermanton,5
+734,Vegetables,Lake April,5
+738,Fruits,West Brandon,5
+756,Bread,Strongmouth,5
+793,Fruits,Lopezport,5
+799,Chicken,New Travisshire,5
+897,Chicken,Jeffreyport,5
+6,Vegetables,South Johnshire,4
+77,Rice,Pereztown,4
+167,Fish,West Melissa,4
+316,Salad,New Denise,4
+454,Pasta,Brianside,4
+658,Vegetables,Carrport,4
+659,Salad,Laurietown,4
+755,Soup,Justinhaven,4
+758,Rice,North Lauren,4
+783,Rice,Madisonfort,4
+862,Dairy,Frederickside,4
+868,Soup,Gaineschester,4
+15,Salad,Belindaville,3
+47,Salad,Anthonyton,3
+104,Dairy,East Johnburgh,3
+139,Rice,Port Richardshire,3
+279,Chicken,Lake Alicia,3
+311,Fish,Port Marissachester,3
+313,Fruits,East Sandratown,3
+340,Fruits,Colemanton,3
+354,Pasta,Lake Christophermouth,3
+490,Salad,East Angela,3
+527,Dairy,Anthonyhaven,3
+567,Bread,New Joel,3
+585,Rice,Maxwellburgh,3
+737,Fish,Kellytown,3
+742,Dairy,Millerview,3
+827,Salad,South Marthahaven,3
+830,Vegetables,Williamsonmouth,3
+924,Fish,New Travisshire,3
+105,Rice,Phillipsmouth,2
+238,Vegetables,Sarahland,2
+298,Chicken,New Jacob,2
+303,Fish,Tamaraside,2
+422,Soup,Timothychester,2
+441,Fruits,Port Tanyaburgh,2
+593,Soup,Snyderton,2
+640,Pasta,Smithfort,2
+672,Bread,South Brenda,2
+735,Fish,Castilloport,2
+739,Chicken,Evansmouth,2
+774,Dairy,New Michaelmouth,2
+790,Chicken,West Whitneymouth,2
+816,Fruits,Port Bryce,2
+953,Soup,East Christophertown,2
+980,Chicken,Brookeland,2
+78,Chicken,Erikatown,1
+134,Rice,Brittanyville,1
+357,Chicken,New Monicaside,1
+368,Salad,Lake Karenfurt,1
+468,Fruits,Lake Anthonyport,1
+647,Rice,Velazquezview,1
+784,Bread,North Gary,1
+859,Pasta,Lake Amymouth,1
+867,Soup,New Hollyfurt,1
+941,Fish,East Lisa,1
